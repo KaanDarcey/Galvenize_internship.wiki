@@ -24,4 +24,4 @@ Here is the list of tasks I was able to complete on my eigth day:
 
 6. Continued to review the functional programming playlist
 
-  Video: https://www.youtube.com/watch?v=BMUiFMZr7vk&list=PL0zVEGEvSaeEd9hlmCXrk5yUyqUag-n84&index=1
+   Video: https://www.youtube.com/watch?v=BMUiFMZr7vk&list=PL0zVEGEvSaeEd9hlmCXrk5yUyqUag-n84&index=1
