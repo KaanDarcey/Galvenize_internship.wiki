@@ -20,6 +20,6 @@ Here is the list of tasks I was able to complete on my ninth day:
 
 3. Learned more about promises
 
-  Video: https://www.youtube.com/watch?v=RvYYCGs45L4
+   Video: https://www.youtube.com/watch?v=RvYYCGs45L4
 
-  Link: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+   Link: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
