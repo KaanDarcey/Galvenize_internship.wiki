@@ -6,7 +6,7 @@ Here is the list of tasks I was able to complete on my twelfth day:
 
 1. Watched a introduction to Jest playlist.
 
-  Video: https://www.youtube.com/watch?v=D9DdY2WmM-s
+   Video: https://www.youtube.com/watch?v=D9DdY2WmM-s
 
 2. Began reading the documentation for Jest.
 
