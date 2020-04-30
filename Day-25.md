@@ -1,4 +1,4 @@
-Galvenize Internship - Day 25
+# Galvenize Internship - Day 25
 
 Today we had a standup with Nahum in which we went over our current progress with the DataGrid tests. After receiving some feedback I went and made the neccesary adjustments and fixes that needed to be made.
 
