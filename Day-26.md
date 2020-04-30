@@ -1,4 +1,4 @@
-Galvenize Internship - Day 26
+# Galvenize Internship - Day 26
 
 Today I worked together with karen so that we could complete the remaining issues we were having wiht our tests.
 
