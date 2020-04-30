@@ -1,4 +1,4 @@
-Galvenize Internship - Day 24
+# Galvenize Internship - Day 24
 
 Today I cotinued to focus on completing the tests for the DataGrid component.
 
